@@ -6,7 +6,7 @@ I'm a backend-focused full-stack engineer passionate about building scalable, fa
 
 ## 💼 About Me
 
-- 🔧 5+ years of experience building high-performance backend services
+- 🔧 6+ years of experience building high-performance backend services
 - 🧠 Strong expertise in microservices, RESTful APIs, job queues, and event-driven architecture
 - 🧪 Obsessed with clean architecture, testability, and readable TypeScript
 - 🛠️ DevOps enthusiast with hands-on experience in CI/CD, containerization, and cloud deployments
